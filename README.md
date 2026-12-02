@@ -14,7 +14,7 @@ Estudo Ciência da Computação na UCB e sou Técnico em Eletrônica pelo IFB.
 | Projeto | O que é | Stack |
 |---|---|---|
 | [**DataOps Sentinel**](https://github.com/Tutusvip/dataops-sentinel) | Auditor de governança para PostgreSQL e para o ETL que o alimenta (Pentaho, dbt, Airflow). Funciona como servidor MCP e como CLI, tem 67 regras e mais de 700 testes, e nunca altera o banco. | Python, PostgreSQL, MCP, Docker |
-| [**NeuralPDF Intelligence**](https://github.com/Tutusvip/neuralpdf-intelligence) | Plataforma para conversar com PDFs: busca híbrida com reranking, chat com RAG, tradução e extração de dados, com LLM local. | FastAPI, React, Qdrant, Elasticsearch, Neo4j, Ollama |
+| [**NeuralPDF Intelligence**](https://github.com/Tutusvip/neuralpdf-intelligence) | Plataforma para conversar com PDFs: busca híbrida com reranking, chat com RAG, tradução e extração de dados, com LLM local. [**Ver demonstração**](https://tutusvip.github.io/neuralpdf-intelligence/) | FastAPI, React, Qdrant, Elasticsearch, Neo4j, Ollama |
 | [**Astra K-Line Diagnostics**](https://github.com/Tutusvip/astra-kline-diagnostics) | Engenharia reversa de protocolos automotivos (ISO 9141-2 / KWP2000) com GUI, CLI e catálogo em PostgreSQL. Em desenvolvimento. | Python, PostgreSQL, pytest |
 
 ### Ferramentas
