@@ -1,63 +1,37 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=05ff00&height=120&section=header"/>
+## Olá, eu sou o Thales 👋
 
+**Engenheiro de Dados** em Brasília, DF. Construo pipelines que levam dados de ERPs, CRMs e APIs até painéis e agentes de IA.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=05ff00&size=35&center=true&vCenter=true&width=1000&lines=Ola+meu+nome+é+Thales+Sousa+Lima;Sou+Analista+de+Dados)](https://git.io/typing-svg) 
+- ETL em **Python** e **Pentaho**, **Arquitetura Medallion** (raw → trusted → refined) em **PostgreSQL**
+- Integrações com **SAP Business One (HANA)**, **Salesforce** e APIs REST, com monitoramento e alertas das cargas
+- **Power BI** (DAX, Power BI Service) e portais web de indicadores
+- **IA generativa:** RAG, agentes e servidores MCP
 
-<div align="center">
-    <img 
-        width="41%" 
-        height="195px" 
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tutusvip&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117"
-        alt="Principais Linguagens Usadas por Tutusvip"
-    />
-</div>
+Estudo Ciência da Computação na UCB e sou Técnico em Eletrônica pelo IFB.
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Tutusvip&bg_color=000000&color=15e5a6&line=07e9a5&point=0a855c&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+### Projetos em destaque
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Tutusvip&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
-</p>
+| Projeto | O que é | Stack |
+|---|---|---|
+| [**DataOps Sentinel**](https://github.com/Tutusvip/dataops-sentinel) | Auditor de governança para PostgreSQL e para o ETL que o alimenta (Pentaho, dbt, Airflow). Funciona como servidor MCP e como CLI, tem 67 regras e mais de 700 testes, e nunca altera o banco. | Python, PostgreSQL, MCP, Docker |
+| [**NeuralPDF Intelligence**](https://github.com/Tutusvip/neuralpdf-intelligence) | Plataforma para conversar com PDFs: busca híbrida com reranking, chat com RAG, tradução e extração de dados, com LLM local. | FastAPI, React, Qdrant, Elasticsearch, Neo4j, Ollama |
+| [**Astra K-Line Diagnostics**](https://github.com/Tutusvip/astra-kline-diagnostics) | Engenharia reversa de protocolos automotivos (ISO 9141-2 / KWP2000) com GUI, CLI e catálogo em PostgreSQL. Em desenvolvimento. | Python, PostgreSQL, pytest |
 
-<div align="center">  
-<a href="https://www.linkedin.com/in/thales-sousa-249062234/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" 
-    alt="LinkedIn Profile">
-</a>
-</div> 
- 
-### Main skills:
-![Node.JS](https://img.shields.io/badge/-Node.JS-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117&textColor=0D1117)&nbsp;
-![React.js](https://img.shields.io/badge/-React.js-0D1117?style=for-the-badge&logo=react&labelColor=0D1117)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117&textColor=0D1117)&nbsp; 
- 
-### Tools:
-![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-0D1117?style=for-the-badge&logo=visual-studio&logoColor=C8A2C8&labelColor=0D1117)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=0D1117&labelColor=0D1117)&nbsp;
-![Git](https://img.shields.io/badge/-Git-0D1117?style=for-the-badge&logo=git&labelColor=0D1117)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&labelColor=0D1117)&nbsp;
-![Windows](https://img.shields.io/badge/-Windows-0D1117?style=for-the-badge&logo=windows&labelColor=0D1117)&nbsp;
-![microsoft-office](https://img.shields.io/badge/-microsoft_office-0D1117?style=for-the-badge&logo=microsoft-office&labelColor=0D1117)&nbsp;
- 
-### Other Knowledge:
-![HTML](https://img.shields.io/badge/-HTML-0D1117?style=for-the-badge&logo=html5&labelColor=0D1117)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-0D1117?style=for-the-badge&logo=CSS3&logoColor=1572B6&labelColor=0D1117)&nbsp;
-![C#](https://img.shields.io/badge/-cSharp-0D1117?style=for-the-badge&logo=csharp&logoColor=purple&labelColor=0D1117)&nbsp; 
-![Python](https://img.shields.io/badge/-python-0D1117?style=for-the-badge&logo=python&logoColor=1572B6&labelColor=0D1117)&nbsp;
-![Boostrap](https://img.shields.io/badge/-boostrap-0D1117?style=for-the-badge&logo=bootstrap&labelColor=0D1117)&nbsp;
-![MySQL](https://img.shields.io/badge/-mysql-0D1117?style=for-the-badge&logo=mysql&labelColor=0D1117)&nbsp;
-![Figma](https://img.shields.io/badge/-figma-0D1117?style=for-the-badge&logo=figma&labelColor=0D1117)&nbsp;
-![Handlebars](https://img.shields.io/badge/-handlebars-0D1117?style=for-the-badge&logo=handlebars&labelColor=0D1117)&nbsp;
-  
-### Studying in this moment:
-![Node.JS](https://img.shields.io/badge/-Node.JS-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117&textColor=0D1117)&nbsp;
-![React.js](https://img.shields.io/badge/-React.js-0D1117?style=for-the-badge&logo=react&labelColor=0D1117)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117&textColor=0D1117)&nbsp;
+### Ferramentas
 
-<!-- <div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{MatheusAlvarez}/count.svg" /></p> 
-<br></div> -->
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
+![Pentaho](https://img.shields.io/badge/Pentaho_PDI-005A9C)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)
+![SAP HANA](https://img.shields.io/badge/SAP_HANA-0FAAFF?logo=sap&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
+### Contato
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=05ff00&height=120&section=footer"/>
+[LinkedIn](https://www.linkedin.com/in/thales-sousa-249062234/) · [Site](https://tutusvip.github.io/Projeto_Site_Curriculo/) · thales.sousa.lima23@gmail.com
 
+Aberto a oportunidades em **Engenharia de Dados**, remoto ou híbrido em Brasília.
